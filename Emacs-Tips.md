@@ -54,7 +54,9 @@ Basically, you want to get to the point of being able to memorize > 50% of the s
 - *Emacs Meta Commands*
   - TBD
 
-## I kind of miss being able to look through all the files in one directory in a code editor. Is there any advice on how to get used to the transition from a code to text editor? 
+## FAQ
+
+### I kind of miss being able to look through all the files in one directory in a code editor. Is there any advice on how to get used to the transition from a code to text editor? 
 
 To look at files in a directory, just `C-z` to suspend and drop to the shell, and just use good ol' `ls` to list the files in the directory.
 
