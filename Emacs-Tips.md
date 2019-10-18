@@ -19,13 +19,13 @@ Basically, you want to get to the point of being able to memorize > 50% of the s
 
 ## What are some of the recommended shortcut keys to learn first in Emacs?
 
-- *Learn these first*
+- **Learn these first**
   - `C-z` - suspend any Unix program, drop to the shell; then use [`ag`](https://github.com/ggreer/the_silver_searcher) to search for what you need. Once you have found you need, `fg` to resume Emacs.
     - you can use `man` or Google/Wikipedia how `jobs`, `fg` work to learn more advanced usage, i.e. `man jobs`, `man fg`
   - `C-g` to cancel whatever intermediate Emacs mode you are in, in case you accidentally triggered a multiple-keystroke command mode
     - hit this a bunch of times if you somehow messed up, and got into some weird state in the mini-buffer
     - Caution: If you press it too many times at the wrong time, you may cause a core dump of Emacs. This is a more advanced scenario that we won't cover now...
-- *Opening files, closing files, working with buffers*
+- **Opening files, closing files, working with buffers**
   - `C-x f C-f` to open another file in Emacs. Repeat as many times as you'd like. The file you already had open will still be open in the background, in another buffer. You can switch back to it via `C-x b`.
   - `C-x b` to switch buffers; you can have multiple buffers open in Emacs at a time (which means, multiple files open, and switch between files). Practice switching between open files.
   - `C-x k` to kill a buffer in Emacs, or close a file, then follow the prompts in the mini-buffer
@@ -34,12 +34,12 @@ Basically, you want to get to the point of being able to memorize > 50% of the s
   - `C-x o` to move from buffer to buffer in split window mode.
   - `C-x 1` to make the current buffer/split window the primary window, and close all others.
   - `C-x 0` to close the current buffer/window.
-- *Basic Movement and Navigation within a File*
+- **Basic Movement and Navigation within a File**
   - `C-p` to move to a previous line
   - `C-n` to move to the next line
   - `C-f` to move forward one character
   - `C-b` to move backwards one character
-- *Advanced Movement and Navigation within a File*
+- **Advanced Movement and Navigation within a File**
   - `C-s` to search (forwards through the file)... type a phrase in the mini-buffer... repeatedly hit `C-s` to search for the next occurrence
   - `C-r` to search backwards through the file. `C-s` to switch directions to forwards.
     - `C-g` to stop searching if you were in search mode
@@ -51,7 +51,7 @@ Basically, you want to get to the point of being able to memorize > 50% of the s
   - `C-w` to "cut" out a selected region to "Emacs clipboard"
     - `C-y` to paste a previously killed or "cut" back into the buffer wherever the cursor is currently at
 
-- *Emacs Meta Commands*
+- **Emacs Meta Commands**
   - TBD
 
 ## FAQ
