@@ -1,4 +1,4 @@
-# Getting Started with Emacs -- A Guide
+# Getting Started with Emacs: A Guide
 
 ## Author
 Jonathan Tsai ([@jontsai](https://github.com/jontsai)), with help from others (see [acknowledgements](#acknowledgements)).
